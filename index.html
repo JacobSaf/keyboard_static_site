@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gaming Keyboards</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <style>
+      body {
+        background: #000;
+        color: #fff;
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      .product-card img {
+        width: 100%;
+        border-radius: 10px;
+        transition: transform 0.3s ease; /*smooth transition*/
+      }
+
+      .product-card img:hover {
+        transform: scale(1.12); /*image grows 12% */
+      }
+      /* NAVBAR */
+      .navbar {
+        width: 100%;
+        background: #111;
+        padding: 15px 20px;
+        display: flex;
+        align-items: center;
+        border-bottom: 2px solid #444;
+      }
+
+      .navbar img {
+        height: 40px;
+      }
+
+      .product-card {
+        background: #111;
+        border: 1px solid #333;
+        border-radius: 10px;
+        padding: 15px;
+        text-align: center;
+      }
+
+      .product-card img {
+        width: 100%;
+        border-radius: 10px;
+      }
+
+      .price {
+        font-size: 18px;
+        margin: 10px 0;
+        color: #fdd835;
+        font-weight: bold;
+      }
+
+      /* BUY BUTTON */
+      .buy-btn {
+        margin-top: 10px;
+        background: #fdd835;
+        color: #000;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .buy-btn:hover {
+        background: #ffe066;
+      }
+
+      /* FOOTER */
+      footer {
+        background: #111;
+        border-top: 2px solid #444;
+        padding: 20px;
+        margin-top: 40px;
+      }
+
+      .footer-form {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+
+      .footer-form img {
+        height: 50px;
+        margin-right: 20px;
+      }
+
+      .footer-form input {
+        padding: 10px;
+        border: 1px solid #555;
+        border-radius: 6px;
+        background: #000;
+        color: #fff;
+        width: 200px;
+      }
+
+      .footer-form button {
+        background: #fdd835;
+        color: #000;
+        padding: 10px 18px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+
+      .footer-form button:hover {
+        background: #ffe066;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVIGATION BAR -->
+    <div class="navbar">
+      <img src="images/corsair-2-logo-black-and-white.png" alt="Corsair Logo" />
+    </div>
+
+    <!-- PRODUCT GRID -->
+    <div class="container">
+      <div class="row mb-3">
+        <div class="col">
+          <div class="product-card">
+            <img
+              src="images/K70_CORE_TKL_WIRELESS_01.avif"
+              class="img-fluid"
+              alt="Wireless Corsair RGB Mechanical Keyboard with black keys and wrist support"
+            />
+            <h3>K70 CORE TKL Wireless</h3>
+            <p class="price">$149.99</p>
+            <button class="buy-btn">BUY</button>
+          </div>
+        </div>
+        <div class="col">
+          <div class="product-card">
+            <img
+              src="images/Apple_K65_PLUS_Blue_01.avif"
+              class="img-fluid"
+              alt="Corsair mechanical keyboard with Apple support, clear body and white keycaps, wired."
+            />
+            <h3>Apple K65 Plus</h3>
+            <p class="price">$129.99</p>
+            <button class="buy-btn">BUY</button>
+          </div>
+        </div>
+        <div class="col">
+          <div class="product-card">
+            <img
+              src="images/CH-91D471E-NA_10.avif"
+              class="img-fluid"
+              alt="RGB Mechanical Keyboard with black and oragne keycaps, wired."
+            />
+            <h3>Model 91D471E</h3>
+            <p class="price">$89.99</p>
+            <button class="buy-btn">BUY</button>
+          </div>
+        </div>
+        <div class="col">
+          <div class="product-card">
+            <img
+              src="images/k55_core_tkl_blk_01.avif"
+              class="img-fluid"
+              alt="Wired Mechanical keyboard with black key caps and RGB"
+            />
+            <h3>K55 Core Black</h3>
+            <p class="price">$79.99</p>
+            <button class="buy-btn">BUY</button>
+          </div>
+        </div>
+        <div class="col">
+          <div class="product-card">
+            <img
+              src="images/K57_RGB_WIRELESS_NA_01.avif"
+              class="img-fluid"
+              alt="Wireless Mechanical keyboard with wrist support and black keycaps"
+            />
+            <h3>K57 RGB Wireless</h3>
+            <p class="price">$99.99</p>
+            <button class="buy-btn">BUY</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mb-3">
+        <div class="col">
+          <div class="product-card">
+            <img
+              src="images/cod_bo7_k65_01.avif"
+              class="img-fluid"
+              alt="Art edition with art on left side of keyboard, mechanical and wireless."
+            />
+            <h3>BO7 Edition</h3>
+            <p class="price">$159.99</p>
+            <button class="buy-btn">BUY</button>
+          </div>
+        </div>
+        <div class="col">
+          <div class="product-card">
+            <img
+              src="images/CH-911D01A-NA_01.avif"
+              class="img-fluid"
+              alt="Wired mechanical keyboard with RGB and all black keycaps."
+            />
+            <h3>Model 911D01A</h3>
+            <p class="price">$109.99</p>
+            <button class="buy-btn">BUY</button>
+          </div>
+        </div>
+        <div class="col">
+          <div class="product-card">
+            <img
+              src="images/K57_RGB_WIRELESS_NA_01.avif"
+              class="img-fluid"
+              alt="Wireless RGB mechanical keyboard with wrist support."
+            />
+            <h3>K57 RGB Wireless</h3>
+            <p class="price">$99.99</p>
+            <button class="buy-btn">BUY</button>
+          </div>
+        </div>
+        <div class="col">
+          <div class="product-card">
+            <img
+              src="images/k65plus_witcher_01.avif"
+              class="img-fluid"
+              alt="Gaming Witcher Edition, black keycaps, wireless. "
+            />
+            <h3>K65 Plus Witcher Edition</h3>
+            <p class="price">$189.99</p>
+            <button class="buy-btn">BUY</button>
+          </div>
+        </div>
+        <div class="col">
+          <div class="product-card">
+            <img
+              src="images/K70_CORE_TKL_01.avif"
+              class="img-fluid"
+              alt="Mechanical keyboard with black keycaps, RGB, wireless."
+            <h3>K70 Core TKL</h3>
+            <p class="price">$139.99</p>
+            <button class="buy-btn">BUY</button>
+          </div>
+        </div>
+        <div class="col">
+          <div class="product-card">
+            <img
+              src="images/K70_PRO_MINI_WIRELESS_PBT_01.avif"
+              class="img-fluid"
+              alt="Responsive image"
+            />
+            <h3>K70 Pro Mini Wireless</h3>
+            <p class="price">$169.99</p>
+            <button class="buy-btn">BUY</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER SECTION -->
+    <footer>
+      <form class="footer-form">
+        <img
+          src="images/corsair-2-logo-black-and-white.png"
+          class="img-fluid"
+          alt="Mini Keyboard with no numberpad, wireless, full RGB and opaque keycaps"
+        />
+
+        <input type="text" placeholder="Full Name" />
+        <input type="email" placeholder="Email Address" />
+        <input type="text" placeholder="Shipping Address" />
+
+        <button type="button">Submit</button>
+      </form>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
